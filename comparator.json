@@ -1,0 +1,13 @@
+{
+  "challenge_module": "ChallengeArxiv260514229",
+  "solution_module": "SolutionArxiv260514229",
+  "theorem_names": [
+    "Arxiv260514229.lm_diameter_attains_gap_bound"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

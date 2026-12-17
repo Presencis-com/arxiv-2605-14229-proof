@@ -1,0 +1,69 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Proof of arXiv:2605.14229 Problem 7: Linear multiplicity rulers attain the greedy gap lower bound"
+  description: >-
+    A complete, self-contained Lean 4 proof of Problem 7 from arXiv:2605.14229 (FormalConjectures/Arxiv/2605.14229/LinearMultiplicityRulers.lean, lm_diameter_attains_gap_bound). For every integer n >= 1, the proof constructs an explicit n-mark linear multiplicity ruler starting at 0 whose diameter exactly attains the greedy gap lower bound, where every positive difference d occurs at most d - 1 times.
+  authors:
+    - "Scott Brown"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Scott Brown"
+
+classification:
+  arxiv: ["math.CO", "math.NT"]
+  msc2020: ["05B10", "11B75"]
+
+sources:
+  - title: "Optimal diameters of linear-multiplicity rulers"
+    id: "arXiv:2605.14229"
+    type: paper
+    location: "Problem 7 (exact attainment of the greedy gap lower bound)"
+    relationship: other
+    note: >-
+      Original problem source tracked in google-deepmind/formal-conjectures
+      (FormalConjectures/Arxiv/2605.14229/LinearMultiplicityRulers.lean).
+    author_endorsement: "not-contacted"
+  - title: "Explicit gap-optimal linear multiplicity rulers for every n >= 1"
+    type: original-proof
+    relationship: other
+    note: >-
+      Original machine-checked Lean 4 proof produced at Presencis Ltd
+      (https://presencis.dev/proofs/arxiv-2605-14229/), using zero sorry, zero native_decide,
+      and strictly the three standard axioms [propext, Classical.choice, Quot.sound].
+
+status:
+  scope: >-
+    Complete Lean 4 proof of `Arxiv260514229.lm_diameter_attains_gap_bound` matching `FormalConjectures/Arxiv/2605.14229/LinearMultiplicityRulers.lean` verbatim.
+    Zero sorry, zero native_decide, standard axioms only.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+    - declaration: "Arxiv260514229.lm_diameter_attains_gap_bound"
+      file: "SolutionArxiv260514229.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["AI-assisted formalization"]
+      tool_setup: >-
+        AI-assisted mathematical discovery and Lean 4 formalization directed, reviewed,
+        and verified by Scott Brown (Presencis Ltd) on leanprover/lean4:v4.36.0 with
+        Mathlib v4.36.0.
+  notes: >-
+    AI models assisted with proof search and Lean 4 formalization under human direction
+    by Scott Brown (Presencis Ltd), with full Lean 4 kernel and Comparator verification.
+
+review:
+  status: "ai-reviewed"
+  reviewers: []
+  notes: >-
+    No external human referee review yet; fully kernel-verified in Lean 4.36.0 against
+    standard axioms only with zero native_decide.
+
+acknowledgements: "Mathlib4 contributors, the Lean 4 team, and Google DeepMind Formal Conjectures."

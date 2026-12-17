@@ -1,0 +1,24 @@
+name = "presencis_arxiv_2605_14229"
+version = "0.1.0"
+keywords = ["math", "lean4", "combinatorics"]
+defaultTargets = ["ChallengeArxiv260514229", "SolutionArxiv260514229"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "PresencisProofs"
+
+[[lean_lib]]
+name = "ChallengeArxiv260514229"
+roots = ["ChallengeArxiv260514229"]
+
+[[lean_lib]]
+name = "SolutionArxiv260514229"
+roots = ["SolutionArxiv260514229"]
